@@ -1,0 +1,12 @@
+{
+  "name": "fenerli-han-relay",
+  "version": "1.0.0",
+  "description": "Fenerli Han 4-digit room code WebSocket relay server",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
